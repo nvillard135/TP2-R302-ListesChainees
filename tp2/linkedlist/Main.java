@@ -28,7 +28,7 @@ public class Main {
         l2.addLast(30);
         System.out.println("retire: " + l2.removeFirst() + ", taille: " + l2.size() + ", first: " + l2.first() + ", last: " + l2.last());
         l2.addLast(40);
-        System.out.println("middle: " + l2.middle().element);
+        System.out.println("middle: " + l2.middle());
 
         DLinkedList l3 = new DLinkedList();
         l3.addLast(20);
